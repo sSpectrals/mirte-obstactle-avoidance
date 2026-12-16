@@ -1,0 +1,15 @@
+# Copied from the robot's ~/mirte_ws/src/mirte_navigation/params/slam_params.yaml, with:
+
+# put here just so i could keep everything in 1 ws
+
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: false
+    mode: "mapping"
+    resolution: 0.05
+    publish_map: true
+    map_update_interval: 5.0
+    use_scan_matching: true
+    map_topic: /map
+    min_laser_range: 0.30
+    max_laser_range: 16.0

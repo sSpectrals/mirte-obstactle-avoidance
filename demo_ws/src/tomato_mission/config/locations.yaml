@@ -1,0 +1,20 @@
+destination:
+  position:
+    x: 1.3368782396804544
+    y: -0.6410124784817418
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.31144440819746716
+    w: 0.9502643740573091
+source:
+  position:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
